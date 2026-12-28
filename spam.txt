@@ -75,3 +75,4 @@ isa
 lmi68
 uzi0
 ckqhk
+pr6k
